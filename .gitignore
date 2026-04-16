@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+Source_Index/chunks/
+Source_Index/*.jsonl
+Database/**/extracted/
+graph-out/

@@ -1,0 +1,4 @@
+# Core runtime mirrored from the reference processing flow.
+openpyxl>=3.1.5,<4
+pypdf>=5.4.0,<6
+pywin32>=308; platform_system == "Windows"
